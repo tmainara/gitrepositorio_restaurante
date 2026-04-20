@@ -1,2 +1,5 @@
+<<<<<<< HEAD
 Versión 1 de menu.html
+=======
+>>>>>>> pruebas2
 Revisar por el jefe
